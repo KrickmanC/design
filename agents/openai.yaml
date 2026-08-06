@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Director"
+  short_description: "Plan coherent brand, UI, and campaign design systems"
+  default_prompt: "Use $design to plan a coherent design brief, system, or asset family for this request."
